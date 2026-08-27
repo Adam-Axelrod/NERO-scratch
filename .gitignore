@@ -1,0 +1,6 @@
+# Virtual environment - 21 MB of installed packages, recreate with pip instead
+.venv/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
